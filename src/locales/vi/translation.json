@@ -1,0 +1,40 @@
+{
+  "home": {
+    "greeting": "Bạn có công việc\nhôm nay cần hoàn thành ✏️",
+    "progress": "tiến độ",
+    "see_all": "xem tất cả",
+    "todays_task": "Hôm nay",
+    "tomorrow_task": "Ngày mai",
+    "all_tasks": "Tất cả công việc"
+  },
+  "progress": {
+    "daily_task": "Công việc hàng ngày",
+    "task_completed": "Đã hoàn thành {{completed}}/{{total}}",
+    "almost_done": "Bạn sắp hoàn thành rồi, cố lênnn"
+  },
+  "search": {
+    "placeholder":"Tìm công việc theo tiêu đề"
+  },
+  "addTask": {
+    "create_title": "Tạo công việc mới",
+    "update_title": "Cập nhật công việc",
+    "schedule": "Lịch trình",
+    "placeholder": "Thêm công việc",
+    "description": "Mô tả",
+    "start_time": "Thời gian bắt đầu",
+    "end_time": "Thời gian kết thúc",
+    "priority": "Mức độ ưu tiên",
+    "high": "Cao",
+    "medium": "Vừa",
+    "low": "Thấp",
+    "get_alert": "Nhận thông báo về việc này",
+    "delete": "Xóa",
+    "save": "Lưu công việc",
+    "update": "Cập nhật",
+    "success": "Thành công",
+    "error": "Lỗi",
+    "enter_title": "Vui lòng nhập tên công việc!",
+    "task_added": "Thêm công việc thành công!",
+    "task_updated": "Cập nhật thành công!"
+  }
+}

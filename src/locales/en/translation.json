@@ -1,0 +1,40 @@
+{
+  "home": {
+    "greeting": "You have got tasks\ntoday to complete ✏️",
+    "progress": "Progress",
+    "see_all": "See All",
+    "todays_task": "Today's task",
+    "tomorrow_task": "Tomorrow Task",
+    "all_tasks": "All Tasks"
+  },
+  "progress": {
+    "daily_task": "Daily Task",
+    "task_completed": "{{completed}}/{{total}} Task Completed",
+    "almost_done": "You are almost done go ahead"
+  },
+  "search": {
+    "placeholder": "Search by title..."
+  },
+  "addTask": {
+    "create_title": "Create new task",
+    "update_title": "Update Task",
+    "schedule": "Schedule",
+    "placeholder": "Add a task...",
+    "description": "Description",
+    "start_time": "Start Time",
+    "end_time": "End Time",
+    "priority": "Priority",
+    "high": "High",
+    "medium": "Medium",
+    "low": "Low",
+    "get_alert": "Get alert for this task",
+    "delete": "Delete",
+    "save": "Add Task",
+    "update": "Update Task",
+    "success": "Success",
+    "error": "Error",
+    "enter_title": "Please enter a task title!",
+    "task_added": "Task added successfully!",
+    "task_updated": "Task updated successfully!"
+  }
+}
